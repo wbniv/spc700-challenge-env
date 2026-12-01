@@ -11,3 +11,7 @@ Validated 2026-11-30 on Linux amd64 with rootless Docker.
 - [x] The published source build context adds only the generic tools and the inert-data smoke helper. No challenge contract, candidate loader, research record, ROM archive or participant source is copied into the image.
 
 The environment check is not a protocol-conformance test or a clean-room certification. Other platforms and rootful Docker were not tested for this release. Installed Debian packages retain their own licenses and may change in future source builds.
+
+## Open specification and workspace — 2026-12-01
+
+The source now publishes SPEC.md and a blank workspace under work/. With networking disabled, the existing v0.1.0 image assembled and linked that workspace and the size check reported 64 bytes. Its STOP placeholder is deliberately not a working loader. No protocol-conformance pass is claimed. README instructions now cover open participation and distinguish the container smoke test, workspace size check and protocol requirements. The prebuilt image is unchanged.
